@@ -1,6 +1,6 @@
-### 🏠 California Housing: Data Cleaning & Visualization Project
+# 🏠 California Housing: Data Cleaning & Visualization Project
 
-# 📋 Project Overview
+## 📋 Project Overview
 
 This project demonstrates a professional data science workflow that transforms a raw and messy dataset into a clean, structured, and visually insightful report.
 
@@ -12,7 +12,7 @@ Using a dataset of 20,640 California housing records, the project implements a f
 **Data Visualization**
 
 
-# 🎯 Project Objectives
+## 🎯 Project Objectives
 1. Handle Missing Values & Duplicates
 
 Identify and resolve missing data and redundant records.
@@ -29,19 +29,19 @@ Create professional charts using Pandas, Matplotlib, and Seaborn.
 
 Convert technical analysis into meaningful and easy-to-understand insights.
 
-# 🛠️ Step-by-Step Technical Procedure
+## 🛠️ Step-by-Step Technical Procedure
 **Step 1: Data Loading & Environment Setup**
 
 The project was conducted using VS Code with Python 3.9.
 The dataset was loaded directly using Pandas to avoid file path issues.
 
-# Libraries used
+## Libraries used
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 import numpy as np
 
-# Load dataset
+## Load dataset
 df = pd.read_csv('housing.csv')
 
 **Step 2: Data Audit (Identifying the Mess)**
@@ -82,7 +82,7 @@ Outliers were capped at the upper bound
 **Step 5: Visual Dashboard Generation**
 
 A professional dashboard was created and saved as:
-# 📁 Housing_Final_Dashboard.png
+### 📁 Housing_Final_Dashboard.png
 
 **Chart 1 – Distribution:**
 Histogram showing housing price distribution after cleaning
@@ -96,11 +96,11 @@ Bar chart showing impact of ocean proximity on housing prices
 
 Properties located near the ocean or bay are significantly more expensive than inland properties.
 
-# 💰 Market Distribution
+### 💰 Market Distribution
 
 Most houses fall within the price range of $150,000 – $300,000.
 
-# ✅ Data Completeness
+### ✅ Data Completeness
 
 Median imputation ensured 100% data retention by filling all missing values.
 
@@ -115,7 +115,7 @@ California_Housing_Project/
 \`\`\`
 
 ## Documentation
-# ⚙️ Requirements & Installation
+### ⚙️ Requirements & Installation
 
 Install required libraries using:
 
